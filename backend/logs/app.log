@@ -1,0 +1,16 @@
+2026-03-19 12:58:14,553 | DEBUG    | passlib.utils.compat | loaded lazy attr 'SafeConfigParser': <class 'configparser.ConfigParser'>
+2026-03-19 12:58:14,554 | DEBUG    | passlib.utils.compat | loaded lazy attr 'NativeStringIO': <class '_io.StringIO'>
+2026-03-19 12:58:14,554 | DEBUG    | passlib.utils.compat | loaded lazy attr 'BytesIO': <class '_io.BytesIO'>
+2026-03-19 12:58:14,564 | DEBUG    | passlib.registry | registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-03-19 12:58:14,694 | INFO     | main | Starting Gym ERP AI Assistant — env=development
+2026-03-19 12:58:14,713 | INFO     | sqlalchemy.engine.Engine | SELECT DATABASE()
+2026-03-19 12:58:14,713 | INFO     | sqlalchemy.engine.Engine | [raw sql] {}
+2026-03-19 12:58:14,715 | INFO     | sqlalchemy.engine.Engine | SELECT @@sql_mode
+2026-03-19 12:58:14,716 | INFO     | sqlalchemy.engine.Engine | [raw sql] {}
+2026-03-19 12:58:14,717 | INFO     | sqlalchemy.engine.Engine | SELECT @@lower_case_table_names
+2026-03-19 12:58:14,717 | INFO     | sqlalchemy.engine.Engine | [raw sql] {}
+2026-03-19 12:58:14,719 | INFO     | sqlalchemy.engine.Engine | BEGIN (implicit)
+2026-03-19 12:58:14,720 | INFO     | sqlalchemy.engine.Engine | SELECT 1
+2026-03-19 12:58:14,720 | INFO     | sqlalchemy.engine.Engine | [generated in 0.00076s] {}
+2026-03-19 12:58:14,721 | INFO     | sqlalchemy.engine.Engine | ROLLBACK
+2026-03-19 12:58:14,721 | INFO     | main | Database connection OK
